@@ -22,7 +22,7 @@ Whether you prefer peaceful building or daring adventures, Homestead provides a 
 ### 📜 Getting Started
 
 * [Installation Guide](https://github.com/iamtokimi/homestead/wiki/Installation-Guide)
-* Recommended Settings
+* [Recommended Settings](https://github.com/iamtokimi/homestead/wiki/Recommended-Settings)
 
 ***
 

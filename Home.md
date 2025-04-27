@@ -29,7 +29,7 @@ Whether you prefer peaceful building or daring adventures, Homestead provides a 
 ### 🛤️ Core Features
 
 * [Quest System Overview](https://github.com/iamtokimi/homestead/wiki/Quest-System-Overview)
-* World Generation Features
+* [World Generation Features](https://github.com/iamtokimi/homestead/wiki/World-Generation-Features)
 * Custom Homestead Mod
 
 ***

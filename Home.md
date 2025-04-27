@@ -1,0 +1,45 @@
+# Welcome to the Homestead Wiki!
+
+🌿 Homestead is a cozy Vanilla+ Minecraft modpack built for explorers, builders, and survivors.
+Whether you prefer peaceful building or daring adventures, Homestead provides a handcrafted experience with custom quests, structures, mobs, and items — all designed to keep you playing far beyond the usual two-week phase.
+
+***
+
+## ✨ What is Homestead?
+
+* Vanilla+: Expands the base game without losing the classic Minecraft feel.
+
+* Custom Quests: A full questline that guides you without limiting your freedom.
+
+* Custom World: Explore hand-built structures, secret areas, and unique landscapes.
+
+* New Mobs and Items: Fresh challenges and tools to make your journey unforgettable.
+
+* Built for Everyone: Perfect for singleplayer, multiplayer, casual players, and long-term worlds.
+
+***
+
+### 📜 Getting Started
+
+* Installation Guide
+* Recommended Settings
+
+***
+
+### 🛤️ Core Features
+
+* Quest System Overview
+* World Generation Features
+* Custom Homestead Mod
+
+***
+
+### 🤝 Community & Support
+
+* Discord: [https://discord.gg/cozycord](https://discord.gg/cozycord)
+* Issues and Bug Reports: Please use the [Issues Tab](https://github.com/iamtokimi/homestead/issues) to report any bugs or problems.
+* Suggestions: We welcome ideas! Feel free to open a feature request.
+
+***
+
+## 🏡 Begin your journey. Build your Homestead.

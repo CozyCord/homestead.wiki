@@ -31,3 +31,5 @@ The CozyCord Team actively monitors for unauthorized redistribution and infringe
 
 ## Contact
 If you wish to request permission for uses not covered by this license, or have any questions regarding the use of the Homestead Modpack, please contact the CozyCord Team directly through our [Discord](https://discord.gg/cozycord). 
+
+### Thank you for respecting the work that has gone into the Homestead Modpack. We hope you enjoy your experience.

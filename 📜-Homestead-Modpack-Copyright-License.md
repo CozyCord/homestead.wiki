@@ -19,6 +19,8 @@ This includes, but is not limited to:
 
 > The Homestead Essentials resource pack
 
+> Tokimi's Terrain Datapack
+
 > Any custom textures, models, branding materials, or proprietary files associated with the modpack
 
 * **No Unauthorized Publishing**:

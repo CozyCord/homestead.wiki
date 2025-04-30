@@ -1,5 +1,9 @@
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
 # 📦 What's Inside the Homestead Mod?
 The **Homestead Mod** is a custom creation developed by the CozyCord team in partnership with [Javivi](https://javivi.dev), designed to enhance your gameplay with exclusive features you won’t find anywhere else. It brings new life, charm, and challenge to your world, perfectly tailored to fit Homestead’s cozy yet adventurous spirit.
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ## 🐾 Features
 * Custom Mobs: Original creatures that add life, companionship, and a little magic to your journey.
@@ -7,6 +11,8 @@ The **Homestead Mod** is a custom creation developed by the CozyCord team in par
 * Mounts and Mob Integration: Rideable creatures that seamlessly interact with other mods for an immersive, cross-mod experience.
 
 This page will guide you through every mob, every item, and all the hidden details packed inside the Homestead Mod. Whether you're collecting, crafting, taming, or adventuring, you'll get to know these new features inside and out!
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ## 🌿 Key Items and Artifacts
 ### 🌟 The Golden Leaf
@@ -32,6 +38,8 @@ Sweet, earthy snacks that bring comfort to creatures of the Homestead world.
 * 🍄 Mushlings
 
 ![image](https://github.com/user-attachments/assets/f11d7d87-bd08-4a97-b316-b10f5311a1ac)
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 
 ## 🐾 New Friends of the Forest
@@ -68,6 +76,8 @@ Sweet, earthy snacks that bring comfort to creatures of the Homestead world.
 > Provides a majestic alternative to traditional mounts
 
 ![image](https://github.com/user-attachments/assets/6f817578-e6e3-45e1-b325-73509f5c19f7)
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 
 ## 🕯️ The Tranquil Lantern

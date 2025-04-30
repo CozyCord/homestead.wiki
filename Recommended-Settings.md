@@ -1,3 +1,5 @@
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
 # 🛠️ Recommended Settings
 To get the best experience in Homestead, here are some recommended settings and tips for smooth gameplay:
 
@@ -9,11 +11,15 @@ Allocating more than 10 GB may **hurt performance** instead of helping it. Stick
 > Need help allocating RAM?
 > Follow this easy tutorial: [How to Allocate RAM in Modrinth](https://youtu.be/G-wsjVbmPiw)
 
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
 ## 🍎 Mac Compatibility
 Homestead does work on Mac! We’ve had multiple beta testers successfully run the pack on **Mac laptops** and **desktops**.
 
 > ⚠️ Note: Shaders can sometimes be tricky on Mac systems.
 Expect potential issues if you use shader packs.
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ## 🖥️ Lower-End Device Recommendations
 If you're using a lower-end gaming laptop or device, we recommend turning off shaders before entering the game.
@@ -26,5 +32,7 @@ If you're using a lower-end gaming laptop or device, we recommend turning off sh
 4. Click Disable.
 
 Turning off shaders can greatly improve your performance if you're experiencing lag!
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ### 🏡 Enjoy your cozy adventure in Homestead! 🌿

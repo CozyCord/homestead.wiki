@@ -1,9 +1,11 @@
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
 # Welcome to the Homestead Wiki!
 
 🌿 Homestead is a cozy Vanilla+ Minecraft modpack built for explorers, builders, and survivors.
 Whether you prefer peaceful building or daring adventures, Homestead provides a handcrafted experience with custom quests, structures, mobs, and items — all designed to keep you playing far beyond the usual two-week phase.
 
-***
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ## ✨ What is Homestead?
 
@@ -17,14 +19,14 @@ Whether you prefer peaceful building or daring adventures, Homestead provides a 
 
 * Built for Everyone: Perfect for singleplayer, multiplayer, casual players, and long-term worlds.
 
-***
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ### 📜 Getting Started
 
 * [Installation Guide](https://github.com/iamtokimi/homestead/wiki/Installation-Guide)
 * [Recommended Settings](https://github.com/iamtokimi/homestead/wiki/Recommended-Settings)
 
-***
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ### 🛤️ Core Features
 
@@ -32,7 +34,7 @@ Whether you prefer peaceful building or daring adventures, Homestead provides a 
 * [World Generation Features](https://github.com/iamtokimi/homestead/wiki/World-Generation-Features)
 * [Custom Homestead Mod](https://github.com/iamtokimi/homestead/wiki/Custom-Homestead-Mod)
 
-***
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ### 🤝 Community & Support
 
@@ -41,6 +43,6 @@ Whether you prefer peaceful building or daring adventures, Homestead provides a 
 * Suggestions: We welcome ideas! Feel free to open a feature request.
 * Copyright License: Here is our [Copyright License](https://github.com/iamtokimi/homestead/wiki/📜-Homestead-Modpack-Copyright-License) to read over if you are worried about what you can and cannot do within the modpack
 
-***
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ## 🏡 Begin your journey. Build your Homestead.

@@ -82,7 +82,7 @@ Sweet, earthy snacks that bring comfort to creatures of the Homestead world.
 
 ## 🕯️ The Tranquil Lantern
 The Tranquil Lantern is more than a light source — it’s a beacon of serenity, infused with ancient forest magic.
-* 🌟 Area of Tranquility (25-Block Radius) Completely disables hostile mob spawns within its range. White orbs float around you while inside the safe zone.
+* 🌟 Area of Tranquility (25-Block Radius) Completely disables hostile mob spawns within its range. White orbs float around you while inside the safe zone. **This also means that mobs cannot enter this 25-block radius!**
 * 💖 Regenerative Grace (Stand On It!) Standing on the lantern grants 5 seconds of Regeneration, helping you recover and rest peacefully.
 * 🔧 Crafting Recipe: ➤ Place 1 Golden Leaf in the center of a crafting table, and surround it with 8 regular lanterns.
 

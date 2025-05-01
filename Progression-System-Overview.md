@@ -8,7 +8,7 @@ Rather than sticking to the default vanilla progression, Homestead introduces a 
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
-## 🪨 Obsidian Equipment – A Mid-Tier Upgrade
+## 🪨 [Obsidian Equipment](https://modrinth.com/mod/obsidian-equipment) – A Mid-Tier Upgrade
 Obsidian Equipment adds a new tier of gear that fits between Diamond and Netherite.
 * Tougher than Diamond
 * Easier to obtain than Netherite
@@ -16,7 +16,7 @@ Obsidian Equipment adds a new tier of gear that fits between Diamond and Netheri
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
-## 💎 Mythic Upgrades – Stat-Based Armor Sets
+## 💎 [Mythic Upgrades](https://modrinth.com/mod/mythic-upgrades) – Stat-Based Armor Sets
 **Mythic Upgrades** introduces multiple unique armor and tool sets, each with distinct effects, bonuses, and playstyles.
 
 Each set is crafted using its respective material block and components. Here's what you can expect:
@@ -47,7 +47,7 @@ Each set is crafted using its respective material block and components. Here's w
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
-## 🔥 Advanced Netherite – Tiered Late-Game Progression
+## 🔥 [Advanced Netherite](https://modrinth.com/mod/advanced-netherite) – Tiered Late-Game Progression
 The **Advanced Netherite** mod reimagines traditional Netherite by introducing upgrade paths that combine Netherite with other materials (Iron, Gold, Diamond, etc.) to enhance or specialize your gear.
 
 This creates an expanded late-game loop, giving you:

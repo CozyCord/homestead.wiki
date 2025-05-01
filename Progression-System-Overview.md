@@ -8,6 +8,26 @@ Rather than sticking to the default vanilla progression, Homestead introduces a 
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
+## 🟠 [Bronze](https://modrinth.com/mod/bronze) – A New Use for Copper
+The Bronze mod introduces a fresh and practical use for copper, offering a full set of bronze weapons, armor, and tools that provide a meaningful mid-game upgrade path.
+
+### ⚙️ Tier Placement
+Bronze gear sits above Iron but below Diamond, striking a balance between accessibility and performance:
+* Similar armor values to Iron
+* +1 Armor Toughness on all armor pieces
+* 16% more durability than Iron
+* The Bronze Chestplate has 1 extra armor point compared to its Iron counterpart
+
+This makes Bronze a fantastic choice for players who want to upgrade from Iron without committing to the full grind of Diamond or beyond.
+
+### 🎨 Armor Trims & Aesthetics
+Bronze armor is fully compatible with Minecraft’s armor trim system, allowing you to:
+* Mix and match trim patterns
+* Experiment with color palettes
+* Customize your look to match your base, biome, or mood
+
+It’s not just functional — it’s also fashionable. Whether you’re roleplaying, exploring, or prepping for battle, Bronze armor lets you look good doing it.
+
 ## 🪨 [Obsidian Equipment](https://modrinth.com/mod/obsidian-equipment) – A Mid-Tier Upgrade
 Obsidian Equipment adds a new tier of gear that fits between Diamond and Netherite.
 * Tougher than Diamond

@@ -42,6 +42,7 @@ Whether you prefer peaceful building or daring adventures, Homestead provides a 
 
 * Discord: [https://discord.gg/cozycord](https://discord.gg/cozycord)
 * Issues and Bug Reports: Please use the [Issues Tab](https://github.com/iamtokimi/homestead/issues) to report any bugs or problems.
+* Tutorial for reporting bugs or requesting features: https://github.com/iamtokimi/homestead/wiki/How-to-Request-Features-&-Submit-Bug-Reports
 * Suggestions: We welcome ideas! Feel free to open a feature request.
 * Copyright License: Here is our [Copyright License](https://github.com/iamtokimi/homestead/wiki/📜-Homestead-Modpack-Copyright-License) to read over if you are worried about what you can and cannot do within the modpack
 

@@ -15,6 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
+(375 Total)
 
 * [Deprecated Farmer's Delight](https://modrinth.com/mod/farmers-delight-fabric)
 * [Let's Do Addon Compat](https://modrinth.com/mod/lets-do-addon-compat)

@@ -17,6 +17,16 @@ Mods marked with ★ are either custom or have special integration built specifi
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
 (375 Total)
 
+**Custom Mods/Datapacks**
+* ★ Homestead Lunar Events
+* ★ Homestead
+* ★ TameableMinisheep
+* ★ TameableMossbloom
+* ★ Tokimi Emojiful Datapack
+* ★ Tokimi's Terrain
+
+**Modlist**
+
 * [Deprecated Farmer's Delight](https://modrinth.com/mod/farmers-delight-fabric)
 * [Let's Do Addon Compat](https://modrinth.com/mod/lets-do-addon-compat)
 * [Let's Do Addon EMI Compat](https://modrinth.com/mod/lets-do-emi-compat)
@@ -185,8 +195,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Handcrafted](https://modrinth.com/mod/handcrafted)
 * [Happy Ghast](https://modrinth.com/mod/happy-ghast)
 * [Hearth & Home](https://modrinth.com/mod/hearth-and-home)
-* ★ Homestead Lunar Events
-* ★ Homestead
 * [Iceberg](https://modrinth.com/mod/iceberg)
 * [Icon Xaero's](https://modrinth.com/resourcepack/icon-xaeros)
 * [Icterine](https://modrinth.com/mod/icterine)
@@ -359,15 +367,11 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Supplementaries](https://modrinth.com/mod/supplementaries)
 * [Supplementaries Squared](https://modrinth.com/mod/supplementaries-squared)
 * [SwingThrough](https://modrinth.com/mod/swingthrough)
-* ★ TameableMinisheep
-* ★ TameableMossbloom
 * [Tectonic](https://modrinth.com/mod/tectonic)
 * [TerraBlender](https://modrinth.com/mod/terrablender)
 * [Things](https://modrinth.com/mod/things)
 * [Tidal Towns](https://modrinth.com/mod/tidal-towns)
 * [Tiny Item Animations](https://modrinth.com/mod/tiny-item-animations)
-* ★ Tokimi Emojiful Datapack
-* ★ Tokimi's Terrain
 * [Tom's Simple Storage Mod](https://modrinth.com/mod/toms-storage)
 * [Tool Stats](https://modrinth.com/mod/tool-stats)
 * [Towns and Towers](https://modrinth.com/mod/towns-and-towers)

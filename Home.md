@@ -33,6 +33,7 @@ Whether you prefer peaceful building or daring adventures, Homestead provides a 
 * [Quest System Overview](https://github.com/iamtokimi/homestead/wiki/Quest-System-Overview)
 * [World Generation Features](https://github.com/iamtokimi/homestead/wiki/World-Generation-Features)
 * [Progression System Overview](https://github.com/iamtokimi/homestead/wiki/Progression-System-Overview)
+* [Peaceful Progression](https://github.com/iamtokimi/homestead/wiki/Peaceful-Progression)
 * [Custom Homestead Mod](https://github.com/iamtokimi/homestead/wiki/Custom-Homestead-Mod)
 * [Full Mods List](https://github.com/iamtokimi/homestead/wiki/Full-Mods-List)
 

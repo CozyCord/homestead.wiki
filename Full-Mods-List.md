@@ -15,7 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(375 Total)
+(376 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Lunar Events
@@ -292,6 +292,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [ParticleRain](https://modrinth.com/mod/particle-rain)
 * [Patchouli](https://modrinth.com/mod/patchouli)
 * [Peaceful Hunger](https://modrinth.com/mod/peaceful-hunger)
+* [Peaceful Mob Drops Complete](https://www.curseforge.com/minecraft/mc-mods/peaceful-mob-drops-complete)
 * [Peaceful Moon](https://www.curseforge.com/minecraft/mc-mods/peaceful-moon-fabric)
 * [Perfect Plushies](https://modrinth.com/mod/perfect-plushies)
 * [Placeables](https://modrinth.com/mod/placeables)

@@ -1,0 +1,47 @@
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
+# 🌐 Homestead Server Pack
+Looking to host your own Homestead multiplayer world?
+We’ve got you covered.
+
+The Homestead Server Pack includes everything you need to run the modpack on your own private server; Whether you're hosting locally for a few friends or renting a full server from a hosting provider.
+
+### _Use Code TOKIMI for 25% off of your server purchase with BisectHosting at https://bisecthosting.com/tokimi_
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
+## 📦 What’s Inside?
+The server pack includes:
+* All required mods and configurations
+* Server.properties preset for quick setup
+* Startup scripts for Windows, Mac, and Linux
+* A HOW-TO-RUN.md guide for easy step-by-step instructions
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
+## 📥 Download the Server Pack
+Click below to download the latest server files:
+
+🔗 [Download Homestead Server Pack](https://www.dropbox.com/scl/fi/zo4euv516pmhxdadkr8xm/Homestead_server_pack.zip?rlkey=z8zpns2uxmjuz3o4mt77un32m&st=thchdf80&dl=0)
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
+## 🛠️ How to Use It
+1. Download the ZIP file from the link above.
+2. Extract the contents to your desired server folder.
+3. Open the HOW-TO-RUN.md file located in the extracted folder.
+4. Follow the instructions based on your operating system (Windows, macOS, or Linux).
+5. Follow [this](https://www.youtube.com/watch?v=X75GbRaGzu8) Port Forward tutorial if you have not already have a port setup on your internet.
+6. Once everything is set up, run the start script and your Homestead server will be live!
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
+## 📎Tips
+* Make sure to allocate at least 6-8 GB of RAM for the server to run smoothly. (Open variables.txt and scroll all the way down to find "JAVA_ARGS="-Xmx6G -Xms6G" Change the numbers before "G" to the specified amount of ram and save the file.)
+* Disable shaders on the client side for lower-end devices.
+* You can adjust world settings in the server.properties file to suit your playstyle.
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
+### 🏡 Play Homestead your way — solo or with friends.
+Build your community. Share your adventure.

@@ -45,7 +45,7 @@ Whether you prefer peaceful building or daring adventures, Homestead provides a 
 * Issues and Bug Reports: Please use the [Issues Tab](https://github.com/iamtokimi/homestead/issues) to report any bugs or problems.
 * [Tutorial for Reporting Bugs or Requesting Features](https://github.com/iamtokimi/homestead/wiki/How-to-Request-Features-&-Submit-Bug-Reports)
 * Suggestions: We welcome ideas! Feel free to open a feature request.
-* [Server Pack](https://github.com/iamtokimi/homestead/wiki/Server-Pack)
+* Server Pack Page: [Server Pack](https://github.com/iamtokimi/homestead/wiki/Server-Pack)
 * Copyright License: Here is our [Copyright License](https://github.com/iamtokimi/homestead/wiki/📜-Homestead-Modpack-Copyright-License) to read over if you are worried about what you can and cannot do within the modpack
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)

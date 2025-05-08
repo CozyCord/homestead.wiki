@@ -48,7 +48,7 @@ _Built on Fabric 0.16.14 | Minecraft 1.20.1 | Java 17_
 * [Tutorial for Reporting Bugs or Requesting Features](https://github.com/iamtokimi/homestead/wiki/How-to-Request-Features-&-Submit-Bug-Reports)
 * Suggestions: We welcome ideas! Feel free to open a feature request.
 * Server Pack Page: [Server Pack](https://github.com/iamtokimi/homestead/wiki/Server-Pack)
-* Copyright License: Here is our [Copyright License](https://github.com/iamtokimi/homestead/wiki/📜-Homestead-Modpack-Copyright-License) to read over if you are worried about what you can and cannot do within the modpack
+* Copyright License: Here is our [Copyright License](https://github.com/iamtokimi/homestead?tab=License-1-ov-file) to read over if you are worried about what you can and cannot do within the modpack
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 

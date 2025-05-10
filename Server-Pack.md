@@ -22,7 +22,7 @@ The server pack includes:
 ## 📥 Download the Server Pack
 Click below to download the latest server files:
 
-🔗 [Download Homestead Server Pack 1.0.1](https://drive.google.com/file/d/1dryoaw7Ct35-Za-mtx35N_jObx-efawR/view?usp=sharing)
+🔗 [Download Homestead Server Pack 1.0.2](https://drive.google.com/file/d/1ht1PmxCtsu55vMLZeTyn-yqtgSm_Cgjj/view?usp=sharing)
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 

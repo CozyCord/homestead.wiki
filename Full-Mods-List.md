@@ -15,7 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(376 Total)
+(375 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Lunar Events
@@ -174,7 +174,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Faux Custom Entity Data](https://modrinth.com/mod/faux-custom-entity-data)
 * [FerriteCore](https://modrinth.com/mod/ferrite-core)
 * [Fetzi's Asian Decoration](https://modrinth.com/mod/fetzis-asian-decoration)
-* [First Person Model](https://modrinth.com/mod/first-person-model)
 * [Flower Tweaks](https://modrinth.com/mod/flower-tweaks)
 * [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port)
 * [Friends&Foes](https://modrinth.com/mod/friends-and-foes)
@@ -216,6 +215,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Jump Over Fences](https://modrinth.com/mod/jump-over-fences)
 * [Just Outdoor Stuffs](https://modrinth.com/mod/just-outdoor-stuffs)
 * [Keep Some Inventory](https://modrinth.com/mod/keep-some-inventory)
+* [kennytvs-epic-force-close-loading-screen-mod-for-fabric](https://modrinth.com/mod/forcecloseworldloadingscreen)
 * [Keybind Fix](https://modrinth.com/mod/keybind-fix)
 * [Kiwi](https://modrinth.com/mod/kiwi)
 * [Konkrete](https://modrinth.com/mod/konkrete)
@@ -248,6 +248,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [MixinTrace](https://modrinth.com/mod/mixintrace)
 * [MmmMmmMmmMmm](https://modrinth.com/mod/mmmmmmmmmmmm)
 * [Mob Explosion Greifing Gamerule](https://modrinth.com/mod/mobexplosiongriefinggamerule)
+* [Mod Loading Screen](https://modrinth.com/mod/mod-loading-screen)
 * [Mod Menu](https://modrinth.com/mod/modmenu)
 * [Model Gap Fix](https://modrinth.com/mod/modelfix)
 * [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
@@ -295,7 +296,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Peaceful Mob Drops Complete](https://www.curseforge.com/minecraft/mc-mods/peaceful-mob-drops-complete)
 * [Peaceful Moon](https://www.curseforge.com/minecraft/mc-mods/peaceful-moon-fabric)
 * [Perfect Plushies](https://modrinth.com/mod/perfect-plushies)
-* [Placeables](https://modrinth.com/mod/placeables)
 * [PneumonoCore](https://modrinth.com/mod/pneumono_core)
 * [Polymorph](https://modrinth.com/mod/polymorph)
 * [Polymorphic Tom's Simple Storage](https://modrinth.com/mod/polymorphic-toms-simple-storag)
@@ -318,7 +318,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Repurposed Structures - Farmer's Delight Compat](https://modrinth.com/mod/repurposed-structures-farmers-delight-compat)
 * [Repurposed Structures](https://modrinth.com/mod/repurposed-structures-fabric)
 * [Repurposed Structures - VillagerPlus Compat](https://modrinth.com/mod/repurposed-structures-villagerplus-compat)
-* [Resource Pack Overrides](https://modrinth.com/mod/resource-pack-overrides)
 * [Resourceful Config](https://modrinth.com/mod/resourceful-config)
 * [Resourceful Lib](https://modrinth.com/mod/resourceful-lib)
 * [Rhino](https://modrinth.com/mod/rhino)

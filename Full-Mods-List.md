@@ -15,7 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(375 Total)
+(372 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Lunar Events
@@ -61,13 +61,11 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Beautify:Refabricated](https://modrinth.com/mod/beautify-refabricated)
 * [Better Climbing](https://modrinth.com/mod/better-climbing)
 * [Better Compatibility Checker](https://modrinth.com/mod/better-compatibility-checker)
-* [Better End Cities For BetterEnd](https://modrinth.com/mod/better-end-cities-for-betterend)
 * [Better Lanterns](https://modrinth.com/resourcepack/better-lanterns)
 * [Better Mount HUD](https://modrinth.com/mod/better-mount-hud)
 * [Better Recipe Book](https://modrinth.com/mod/brb)
 * [Better Than Mending](https://modrinth.com/mod/better-than-mending)
 * [Better Trees](https://modrinth.com/mod/better-trees)
-* [BetterEnd](https://modrinth.com/mod/betterend)
 * [Biome Spawn Point](https://modrinth.com/mod/biome-spawn-point)
 * [Blahaj](https://modrinth.com/mod/blahaj_fabric)
 * [Block Runner](https://modrinth.com/mod/block-runner)
@@ -209,6 +207,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Iris Shaders](https://modrinth.com/mod/iris)
 * [Iris/Oculus & GeckoLib Compat](https://modrinth.com/mod/geckoanimfix)
 * [Iron Chests: Restocked](https://modrinth.com/mod/ironchests)
+* [Item Obliterator](https://modrinth.com/mod/item-obliterator)
 * [Jade](https://modrinth.com/mod/jade)
 * [Jade Addons](https://modrinth.com/mod/jade-addons-fabric)
 * [JamLib](https://modrinth.com/mod/jamlib)
@@ -248,7 +247,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [MixinTrace](https://modrinth.com/mod/mixintrace)
 * [MmmMmmMmmMmm](https://modrinth.com/mod/mmmmmmmmmmmm)
 * [Mob Explosion Greifing Gamerule](https://modrinth.com/mod/mobexplosiongriefinggamerule)
-* [Mod Loading Screen](https://modrinth.com/mod/mod-loading-screen)
 * [Mod Menu](https://modrinth.com/mod/modmenu)
 * [Model Gap Fix](https://modrinth.com/mod/modelfix)
 * [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
@@ -332,7 +330,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Secure Crops](https://modrinth.com/mod/secure-crops)
 * [Shulker Drops Two](https://modrinth.com/mod/shulker-drops-two)
 * [Simple Copper Pipes](https://modrinth.com/mod/simple-copper-pipes)
-* [Simple Uncrafting Table](https://modrinth.com/mod/simple-uncrafting-table)
 * [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat)
 * [Sit](https://modrinth.com/mod/bl4cks-sit)
 * [Smarter Farmers](https://modrinth.com/mod/smarter-farmers-farmers-replant)

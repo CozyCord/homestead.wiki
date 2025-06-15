@@ -2,6 +2,8 @@
 
 ![](https://cdn.modrinth.com/data/cached_images/164e422c951a1fa9b9023f9d7d1a7bfee1be545b.png)
 
+## Video on the Update: https://youtu.be/VgPItPGxvSE
+
 ## Added Mods/Datapacks
 
 * BisectHosting Server Integration Menu

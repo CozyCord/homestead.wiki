@@ -21,7 +21,6 @@
 * JEED
 * JEI
 * JEP
-* JER
 * Just Hammers
 * Keybind Fix Updated
 * Open Parties and Claims

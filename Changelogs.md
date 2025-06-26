@@ -1,3 +1,64 @@
+# 1.1.1 Update Changelog
+
+# 🧱 Added Mods/Datapacks
+* Create Slice & Dice
+* Grind Enchantments
+
+# ❌ Removed Mods/Datapacks
+* Bronze (rework of the progression)
+* Controlling (was causing issues where you could not rebind or unbind certain keybinds)
+* Diagonal Fences (was causing missing textures on fences when messing with resource pack order)
+* End’s Phantasm (was causing the slow chunk loading issues and an issue where you fall through the End spawn platform)
+* GPUTape
+
+# 🛠️ Fixed/Added
+* Added AMD Drivers and Nvidia Graphics Card items to craft a special plush
+* Changed the texture of the mushroom crosshair back to the normal one since everyone hated on it :(
+* Changed the weights of the Eldritch End biomes to help with lag and entity spawning (Requested by Agant from Discord)
+* Fixed sophisticated storage stack upgrade recipes to match and convert the same as the backpack ones (Requested by Yuri on Discord/Github)
+* Fixed the Infinite Amethyst Shard glitch
+* Fixed the invisible content creator Plushies
+* Fixed the issue where you couldn’t use fireworks unless you killed the dragon
+* Fixed the missing fence texture issue
+* Fixed the Obsidian Sword not having the right attack damage (Requested by laurel from Discord)
+* Fixed the wheat flour recipe by creating a new way to get Wheat Flour through using different mods items (Requested by Galennare on Github)
+* Made changes to progression again (Wood > Diamond works like vanilla; After Diamond you go to Obsidian, then to Netherite, then to Advanced Netherite, then to Mythic Upgrades)
+* Made it so that Tree Resin from Hexalia can be gotten from the Farmers Delight Cutting Board (Requested by Yuri on Github)
+* Made it so that you now spawn at the dragon fight instead of at the outer end islands
+* Reverted the Vein Miner Changes made in the last update (Now Only Works as Intended; On Pickaxes for Ores)
+* Updated the Saddle recipe since it used Bronze Ingots, now uses Iron Ingots
+
+# 🔃 Updated/Downgraded
+* 3d Skin Layers Updated
+* BadOptimizations Updated
+* Construction Wand Updated
+* Deltabox Lib Updated
+* Emiffect Updated
+* Enchanter Fix Updated
+* Entity Culling Updated
+* Euphoria Patches Updated
+* Fabric Language Kotlin Updated
+* Geckolib Updated
+* Geophilic Updated
+* Language Reload Updated
+* MCPitanLib Updated
+* ModernFix Downgraded, then Updated
+* Moonlight Lib Updated
+* Not Enough Animations Updated
+* Oh The Biomes We’ve Gone Updated
+* Packet Fixer Updated
+* Pale Garden Backport: The Garden Awakens Updated
+* Sophisticated Core/Backpacks/Storage Downgraded (fixed the tooltip bug)
+* Structure Credits Updated
+
+# 🎨 Resourcepacks / Graphic Changes / Quest Changes
+* Added back Stay True (was a mistake)
+* Changed the quests that required Bronze (now removed)
+* Condensed “Fancy Beds”, “Create Touch Ups”, and “Create Sophisticated Backpacks” all into the Homestead Essentials resource pack so it cleans up the resource pack list
+* Made it so that NoBushyLeaves Addon for Stay True is now toggleable and able to be turned on or off
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
 # 1.1.0 Update Changelog
 
 ![](https://cdn.modrinth.com/data/cached_images/164e422c951a1fa9b9023f9d7d1a7bfee1be545b.png)

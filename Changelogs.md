@@ -1,4 +1,4 @@
-# 1.1.1 Update Changelog
+# 1.1.1 Hotfix Changelog
 
 # 🧱 Added Mods/Datapacks
 * Create Slice & Dice

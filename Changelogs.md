@@ -1,7 +1,7 @@
 # 1.1.2 Update Changelog
 
 # Added Mods/Datapacks
-* Easy Nametags
+* Convenient Nametags
 * Harvestable Flowers
 * STFU
 * Too Cheap!

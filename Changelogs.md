@@ -1,3 +1,55 @@
+# 1.1.2 Update Changelog
+
+# Added Mods/Datapacks
+* Easy Nametags
+* Harvestable Flowers
+* STFU
+* Too Cheap!
+
+# Removed Mods/Datapacks
+* BadOptimizations (replaced)
+* Controlify (was causing an insane 0 fps bug)
+
+# Fixed/Added
+* Added a duplicate recipe for the obsidian template
+* Added more content creator plushies :)
+* Fixed chunky working very slow in overworld
+* Fixed recipes for Hammer Cores since they were really expensive
+* Fixed Resource Pack order for new players / fresh installs
+
+# Updated/Downgraded
+* 3D Skin Layers Updated
+* AzureLib Updated
+* BadOptimizations Updated
+* Balm Updated
+* Camerapture Updated
+* Data Anchor Updated
+* Double Doors Updated
+* EMIffect Updated
+* EnchanterFix Updated
+* Entity Culling Updated
+* Fancy Menu Updated
+* Fzzy Config Updated
+* GeckoLib Updated
+* Hexalia Updated
+* ImmediatelyFast Updated
+* Lithostitched Updated
+* MCPitanLib Updated
+* Modern Fix Downgraded
+* Moonlight Lib Updated
+* Oh The Biomes We’ve Gone Downgraded (thanks to robostus sophie and lunaceon) [was causing slow chunk loading and also cps generating with chunky]
+* Packet Fixer Updated
+* Packet Fixer Updated (duplicate entry)
+* Polymorphic Tom's Simple Storage Updated
+* Simple Voice Chat Updated
+* Spuds Shops Updated
+* Stack Refill Updated
+* Storage Drawers Updated
+* Super Duper Vanilla Shaders Updated
+* Supplementaries Updated
+* Xaeros Minimap Updated
+* Xaeros WorldMap Updated
+
 # 1.1.1 Hotfix Changelog
 
 # 🧱 Added Mods/Datapacks

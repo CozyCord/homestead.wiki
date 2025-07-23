@@ -16,6 +16,9 @@
 * Fixed chunky working very slow in overworld
 * Fixed recipes for Hammer Cores since they were really expensive
 * Fixed Resource Pack order for new players / fresh installs
+* Fixed controllers causing insane 0 fps issue
+* Fixed controllers not allowing players to play on keyboard and mouse
+* Lightly fixed slow chunk generation
 
 # Updated/Downgraded
 * 3D Skin Layers Updated

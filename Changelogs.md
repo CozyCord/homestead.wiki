@@ -18,6 +18,7 @@
 * Fixed Resource Pack order for new players / fresh installs
 * Fixed controllers causing insane 0 fps issue
 * Fixed controllers not allowing players to play on keyboard and mouse
+* Fixed Chipped Tables not working correctly
 * Lightly fixed slow chunk generation
 
 # Updated/Downgraded

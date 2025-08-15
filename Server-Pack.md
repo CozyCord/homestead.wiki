@@ -47,7 +47,7 @@ Click below to download the latest server files:
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 
 ## 📎Tips
-* Make sure to allocate at least 6-8 GB of RAM for the server to run smoothly. (Open variables.txt and scroll all the way down to find "JAVA_ARGS="-Xmx6G -Xms6G" Change the numbers before "G" to the specified amount of ram and save the file.)
+* Make sure to allocate at least 8-12 GB of RAM for the server to run smoothly. [For servers with 3-5+ players, you will need more RAM.] (Open variables.txt and scroll all the way down to find "JAVA_ARGS="-Xmx6G -Xms6G" Change the numbers before "G" to the specified amount of ram and save the file.)
 * Disable shaders on the client side for lower-end devices.
 * You can adjust world settings in the server.properties file to suit your playstyle.
 

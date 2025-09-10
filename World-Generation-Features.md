@@ -17,7 +17,7 @@ We've included several biome-expanding mods to breathe life into every corner of
 * **🌍 [Oh The Biomes We've Gone](https://modrinth.com/mod/oh-the-biomes-weve-gone)** – Expands both the Overworld and Nether with breathtaking new biomes.
 * **🔥 [Incendium](https://modrinth.com/datapack/incendium)** – Reimagines the Nether into a more terrifying (and beautiful) landscape.
 * **🕳️ [Deeper and Darker](https://modrinth.com/mod/deeperdarker)** – Introduces chilling new layers beneath the Deep Dark.
-* **🌌 [BetterEnd](https://modrinth.com/mod/betterend)** – Transforms the End dimension into a mystical, alien world worth exploring.
+* **🌌 [Eldritch End](https://modrinth.com/mod/eldritch-end)** – Transforms the End dimension into a mystical, alien world worth exploring.
 
 3. **Natural Terrain Overhaul**:
 We’ve enhanced the way terrain generates to make every landscape feel organic, natural, and immersive:

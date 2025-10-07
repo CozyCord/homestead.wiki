@@ -1,3 +1,121 @@
+# 🪵 Homestead 1.1.3 Update Changelog
+
+## 🌱 Added Mods & Datapacks
+- **Vanilla Backport**
+- **Platform** *(Dependency)*
+- **AAA Particles**
+- **CraterLib** *(Dependency)*
+
+---
+
+## ❌ Removed Mods & Datapacks
+- Arrow Collector  
+- Biome Spawn Point  
+- Better Trees *(Mod, switched to datapack)*  
+- Boat Break Fix  
+- Camera Utils  
+- Cherished Worlds  
+- Clean F3  
+- Cooked Carrots  
+- Dungeons and Taverns *(Mod, switched to datapack)*  
+- Experienced Crops  
+- Fabrishot  
+- Gliders  
+- Improved Pillager Outpost *(Mod, switched to datapack)*  
+- Incendium *(Mod, switched to datapack)*  
+- Language Reload  
+- Global Packs  
+- Qrafty’s End Villages *(Mod, switched to datapack)*  
+- Qraftyfied *(Mod, switched to datapack)*  
+- Recipe Generator  
+- Seamless  
+- Structure Credits  
+- Pale Garden Backport  
+- Happy Ghast Backport  
+- Embers Underground Rooms  
+
+---
+
+## 🧸 Fixes & Additions
+- Fixed **plushie names** and **loot tables**
+- Added missing **plushies to treasure loot tables**
+- Fixed **Hexalia** and **Worm Whisperer** quests
+- Fixed **Mac issues** with Eldritch End and AAA Particles
+- Fixed **infinite copper glitch**
+- Removed **Herobrine** 👀
+- Added **Rope Arrow recipe**
+- Multiple **bug fixes**, **performance improvements**, and **config cleanups**
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- Let’s Do Addon Compat → **2.2.4**
+- Let’s Do Beachparty → **2.0.3**
+- Let’s Do Brewery → **2.0.6**
+- Let’s Do Candlelight → **2.0.5**
+- Let’s Do Farm & Charm → **1.0.13**
+- Let’s Do Vinery → **1.4.41**
+- Let’s Do WilderNature → **1.0.6**
+- 3D Skin Layers → **1.9.0**
+- Alcocraft+ → **2.1.0**
+- Amendments → **2.2.3**
+- AzureLib → **3.0.26**
+- Balm → **7.3.36**
+- Chat Heads → **0.14.0**
+- Collective → **8.7**
+- Companion → **5.3.1**
+- CraftTweaker → **14.0.59**
+- Crate Delight → **25.09.22**
+- CreativeCore → **2.12.34**
+- Deimos → **2.4**
+- EMIffect → **2.1.6**
+- Euphoria Patches → **1.7.0-r5.6**
+- Fabric Language Kotlin → **1.13.6**
+- FancyMenu → **3.7.0**
+- Fzzy Config → **0.7.2**
+- Geckolib → **4.8.2**
+- Geophilic → **3.4.4**
+- Hexalia → **1.2.62**
+- ImmediatelyFast → **1.5.2**
+- JEBr → **2.2.1**
+- JEI → **15.20.0.116**
+- Ksyxis → **1.3.4**
+- LambDynamicLights → **4.4.0**
+- Macaw’s Paths & Pavings → **1.1.1**
+- ModernFix → **5.24.4**
+- MmmMmmMmmMmm → **2.0.8**
+- Moonlight Lib → **2.16.14**
+- More Compatibility Variants (Nature’s Spirit) → **1.0.4**
+- Nature’s Delight → **1.11**
+- Nature’s Spirit → **2.2.5**
+- NiftyCarts → **20.1.5**
+- NotEnoughAnimations → **1.10.2**
+- Oh The Biomes We’ve Gone → **1.6.6**
+- Open Parties & Claims → **0.25.5**
+- Packet Fixer → **3.3.0**
+- Particle Rain → **v4-beta.2**
+- Polymorphic Tom’s Simple Storage → **1.0.4**
+- Puzzles Lib → **8.1.33**
+- Rebind Narrator → **2025.09.11**
+- Repurposed Structures → **7.1.19**
+- RightClickHarvest → **4.6.0**
+- Sawmill → **1.4.10**
+- Simple Voice Chat → **2.6.4**
+- Sodium Options Mod Compat → **1.0.0**
+- Sophisticated Core → **1.2.7.13.162**
+- Sophisticated Backpacks → **3.23.4.4.105**
+- Sophisticated Storage → **1.3.5.7.132**
+- Spud’s Shops → **1.9.0**
+- Storage Drawers → **12.14.3**
+- Subtle Effects → **1.13.0**
+- Supplementaries → **3.1.40**
+- Supplementaries Squared → **1.1.23**
+- Tectonic → **3.0.13**
+- Via Romana → **2.0.1**
+- Zoomify → **2.14.6**
+
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
 # 1.1.2 Update Changelog
 
 # Added Mods/Datapacks

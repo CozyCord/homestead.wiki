@@ -124,9 +124,13 @@
 * STFU
 * Too Cheap!
 
+---
+
 # Removed Mods/Datapacks
 * BadOptimizations (replaced)
 * Controlify (was causing an insane 0 fps bug)
+
+---
 
 # Fixed/Added
 * Added a duplicate recipe for the obsidian template
@@ -138,6 +142,8 @@
 * Fixed controllers not allowing players to play on keyboard and mouse
 * Fixed Chipped Tables not working correctly
 * Lightly fixed slow chunk generation
+
+---
 
 # Updated/Downgraded
 * 3D Skin Layers Updated
@@ -172,11 +178,15 @@
 * Xaeros Minimap Updated
 * Xaeros WorldMap Updated
 
+![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
+
 # 1.1.1 Hotfix Changelog
 
 # 🧱 Added Mods/Datapacks
 * Create Slice & Dice
 * Grind Enchantments
+
+---
 
 # ❌ Removed Mods/Datapacks
 * Bronze (rework of the progression)
@@ -184,6 +194,8 @@
 * Diagonal Fences (was causing missing textures on fences when messing with resource pack order)
 * End’s Phantasm (was causing the slow chunk loading issues and an issue where you fall through the End spawn platform)
 * GPUTape
+
+---
 
 # 🛠️ Fixed/Added
 * Added AMD Drivers and Nvidia Graphics Card items to craft a special plush
@@ -201,6 +213,8 @@
 * Made it so that you now spawn at the dragon fight instead of at the outer end islands
 * Reverted the Vein Miner Changes made in the last update (Now Only Works as Intended; On Pickaxes for Ores)
 * Updated the Saddle recipe since it used Bronze Ingots, now uses Iron Ingots
+
+---
 
 # 🔃 Updated/Downgraded
 * 3d Skin Layers Updated
@@ -224,6 +238,8 @@
 * Pale Garden Backport: The Garden Awakens Updated
 * Sophisticated Core/Backpacks/Storage Downgraded (fixed the tooltip bug)
 * Structure Credits Updated
+
+---
 
 # 🎨 Resourcepacks / Graphic Changes / Quest Changes
 * Added back Stay True (was a mistake)

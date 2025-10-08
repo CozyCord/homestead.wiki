@@ -1,5 +1,7 @@
 # 🪵 Homestead 1.1.3 Update Changelog
 
+(! NOTE: WITH THE REMOVAL OF THE HAPPY GHAST BACKPORT AND PALE GARDEN BACKPORT, YOU WILL LOSE YOUR HAPPY GHASTS AND BLOCKS YOU HAVE OBTAINED FROM THESE MODS! BACKUP YOUR WORLD, OR SIMPLY ADD THESE MODS BACK IF YOUD LIKE! JUST KNOW IT WILL BE REDUNDANT BECAUSE OF THE ADDITION OF VANILLA BACKPORT! )
+
 ## 🌱 Added Mods & Datapacks
 - **Vanilla Backport**
 - **Platform** *(Dependency)*
@@ -31,7 +33,7 @@
 - Seamless  
 - Structure Credits  
 - Pale Garden Backport  
-- Happy Ghast Backport  
+- Happy Ghast Backport
 - Embers Underground Rooms  
 
 ---

@@ -15,7 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(376 Total)
+(374 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Lunar Events
@@ -168,7 +168,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [FzzyConfig](https://modrinth.com/mod/fzzy-config)
 * [GeckoLib](https://modrinth.com/mod/geckolib)
 * [Geophilic](https://modrinth.com/mod/geophilic)
-* [Happy Ghast (Datapack)](https://modrinth.com/mod/happy-ghast)
 * [Hearth & Home](https://modrinth.com/mod/hearth-and-home)
 * [Hexalia](https://modrinth.com/mod/hexalia)
 * [Iceberg](https://modrinth.com/mod/iceberg)
@@ -266,7 +265,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Open Parties and Claims](https://modrinth.com/mod/open-parties-and-claims)
 * [owo-lib](https://modrinth.com/mod/owo-lib)
 * [Packet Fixer](https://modrinth.com/mod/packet-fixer)
-* [Pale Garden (Datapack)](https://modrinth.com/mod/pale-garden-backport)
 * [Patchouli](https://modrinth.com/mod/patchouli)
 * [Peaceful Hunger](https://modrinth.com/mod/peaceful-hunger)
 * [Peaceful Mob Drops Complete](https://www.curseforge.com/minecraft/mc-mods/peaceful-mob-drops-complete)

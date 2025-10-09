@@ -24,7 +24,6 @@
 - Fabrishot  
 - Gliders  
 - Improved Pillager Outpost *(Mod, switched to datapack)*  
-- Incendium *(Mod, switched to datapack)*  
 - Language Reload  
 - Global Packs  
 - Qrafty’s End Villages *(Mod, switched to datapack)*  

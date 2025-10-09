@@ -174,7 +174,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Icterine](https://modrinth.com/mod/icterine)
 * [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast)
 * [Improved Pillager Outpost (Datapack)](https://modrinth.com/mod/improved-pillager-outpost)
-* [Incendium (Datapack)](https://modrinth.com/mod/incendium)
+* [Incendium](https://modrinth.com/mod/incendium)
 * [Indium](https://modrinth.com/mod/indium)
 * [Inventory Sorting](https://modrinth.com/mod/inventory-sorting)
 * [Inventory Totem](https://modrinth.com/mod/inventory-totem)

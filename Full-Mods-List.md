@@ -15,7 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(374 Total)
+(372 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Lunar Events
@@ -43,7 +43,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Let's Do WilderNature](https://modrinth.com/mod/lets-do-wildernature)
 * [3D Skin Layers](https://modrinth.com/mod/3dskinlayers)
 * [AcceleratedDecay](https://modrinth.com/mod/accelerated-decay)
-* [AAA Particles](https://modrinth.com/mod/aaa-particles)
 * [AdvancedNetherite](https://modrinth.com/mod/advanced-netherite)
 * [AdvancementPlaques](https://modrinth.com/mod/advancement-plaques)
 * [AdvancementInfo](https://modrinth.com/mod/advancementinfo)
@@ -189,7 +188,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Jade Addons](https://modrinth.com/mod/jade-addons-fabric)
 * [JamLib](https://modrinth.com/mod/jamlib)
 * [JEBr](https://modrinth.com/mod/justenoughbreeding)
-* [JEED](https://modrinth.com/mod/just-enough-effect-descriptions-jeed)
 * [JEI](https://modrinth.com/mod/jei)
 * [JEP](https://modrinth.com/mod/just-enough-professions-jep)
 * [Jump Over Fences](https://modrinth.com/mod/jump-over-fences)

@@ -17,6 +17,7 @@
 - **Fixed the weird particle issue**
 - **Fixed the broken EMI issue**
 - **Fixed the missing glider quest(added mod back)**
+- **Fixed the "No FTB MODS" screen not showing for Modrinth downloaders**
 
 ## 🔧 Updated / Downgraded Mods
 

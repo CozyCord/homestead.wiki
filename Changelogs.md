@@ -1,3 +1,37 @@
+# 🪵 Homestead 1.1.4 Update Changelog
+
+## 🌱 Added Mods & Datapacks
+- **Gliders**
+
+---
+
+## ❌ Removed Mods & Datapacks
+
+- **JEED**
+- **AAA Particles**
+
+---
+
+## 🧸 Fixes & Additions
+
+- **Fixed the weird particle issue**
+- **Fixed the broken EMI issue**
+- **Fixed the missing glider quest(added mod back)**
+
+## 🔧 Updated / Downgraded Mods
+
+- **Farm and Charm Updated > 1.0.14**
+- **3D Skin Layers Updated > 1.9.2**
+- **Camerapture Updated  > 1.10.8**
+- **Dark Paintings Updated  > 17.0.5**
+- **Peaceful Hunger Updated  > 2.1.0**
+- **Sophisticated Core Updated > 1.2.7.14.163**
+- **Sophisticated Storage Updated > 1.3.5.8.134**
+- **Tectonic Updated > 3.0.14**
+- **Entity Culling Updated > 1.9.0**
+
+---
+
 # 🪵 Homestead 1.1.3 Update Changelog
 
 (⚠️NOTE: WITH THE REMOVAL OF THE HAPPY GHAST BACKPORT AND PALE GARDEN BACKPORT, YOU WILL LOSE YOUR HAPPY GHASTS AND BLOCKS YOU HAVE OBTAINED FROM THESE MODS! BACKUP YOUR WORLD, OR SIMPLY ADD THESE MODS BACK IF YOUD LIKE! JUST KNOW IT WILL BE REDUNDANT BECAUSE OF THE ADDITION OF VANILLA BACKPORT! )

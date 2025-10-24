@@ -1,3 +1,63 @@
+# 🎃 Homestead 1.2.0 Update Changelog
+
+## 🌱 Added Mods & Datapacks
+- **FroglightsReimagined**
+- **ExcavatorsAndHammers**
+- **Fairy Lights**
+- **Macaw’s Holidays**
+- **Pumpkins Accelerated**
+- **Show Me Your Skin!**
+- **CozyStudios Core**
+- **Tooltip Overhaul**
+
+---
+
+## ❌ Removed Mods & Datapacks
+- **Peaceful Mob Drops**
+- **Why Stacks of 16?**
+- **Wool Tweaks**
+- **Legendary Tooltips**
+
+---
+
+## 🧸 Fixes & Additions
+- **Added the brand new Halloween background and logo for spoopy time!**
+- **Made crystal clusters more accessible for decoration purposes**
+- **All hops now work across every beer brewing recipe**
+- **Removed all Spelunkery and Clutter copper nuggets and adjusted recipes to use Create copper nuggets (includes conversion recipes)**
+- **Replaced Peaceful Mob Drops with KubeJS scripts**
+- **Fixed quests that had missing items**
+- **Added a brand new fishing questline 🐟**
+- **Balanced various quest rewards**
+- **Fixed the no health regeneration bug**
+- **Fixed tooltips showing a shield icon on non-shield items**
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- **AzureLib Updated > 3.0.27**
+- **Balm Updated > 7.3.37**
+- **Collective Updated > 8.12**
+- **Entity Culling Updated > 1.9.2**
+- **Euphoria Patches Updated > 1.7.3-r5.6.1**
+- **Fzzy Config Updated > 0.7.3**
+- **MCPitanLib Updated > 3.4.1**
+- **Moonlight Lib Updated > 2.16.15**
+- **Nature’s Delight Updated > 1.12**
+- **Oh The Trees You’ll Grow Updated > 1.4.2**
+- **OPAC Updated > b0.25.8**
+- **Particle Rain Updated > v4-beta.3**
+- **Peaceful Hunger Updated > 2.2.0**
+- **Rebind Narrator Updated > 2025.10.21**
+- **Simple Voice Chat Updated > 2.6.6**
+- **Sophisticated Storage Updated > 1.3.5.9.136**
+- **Subtle Effects Updated > 1.13.1**
+- **Supplementaries Updated > 3.1.41**
+- **Supplementaries Squared Updated > 1.1.25**
+- **Tectonic Updated > 3.0.16**
+
+---
+
 # 🪵 Homestead 1.1.4 Update Changelog
 
 ## 🌱 Added Mods & Datapacks

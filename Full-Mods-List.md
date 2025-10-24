@@ -15,11 +15,10 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(372 Total)
+(376 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Lunar Events
-* ★ Homestead
 * ★ Homestead Mod Configurations
 * ★ Homestead Addons
 * ★ TameableMinisheep
@@ -86,6 +85,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Copycats+](https://modrinth.com/mod/copycats)
 * [CorgiLib](https://modrinth.com/mod/corgilib)
 * [CoroUtil](https://modrinth.com/mod/coroutil)
+* [CozyStudio's Core](https://modrinth.com/mod/cozystudios-core)
 * [CraftingPad](https://modrinth.com/mod/craftingpad)
 * [CraftTweaker](https://modrinth.com/mod/crafttweaker)
 * [Crate Delight](https://modrinth.com/mod/crate-delight)
@@ -135,6 +135,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Enhanced Celestials](https://modrinth.com/mod/enhanced-celestials)
 * [Entity Culling](https://modrinth.com/mod/entityculling)
 * [Euphoria Patches](https://modrinth.com/mod/euphoria-patches)
+* [ExcavatorsAndHammers](https://modrinth.com/mod/excavatorsandhammers)
 * [Expanded Delight](https://modrinth.com/mod/expanded-delight)
 * [Explorer's Compass](https://modrinth.com/mod/explorers-compass)
 * [Extra Thicc Packets](https://modrinth.com/mod/extra-thicc-packets)
@@ -144,6 +145,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [FabricSkyBoxes](https://modrinth.com/mod/nuit)
 * [FabricSkyBoxes Interop](https://modrinth.com/mod/nuit-interop)
 * [Fadeless](https://modrinth.com/mod/fadeless)
+* [Fairy Lights](https://modrinth.com/mod/fairy-lights-fabric)
 * [Fancy Beds](https://modrinth.com/resourcepack/fancy-beds)
 * [FancyMenu](https://modrinth.com/mod/fancymenu)
 * [Farmer's Delight Refabricated](https://modrinth.com/mod/farmers-delight-refabricated)
@@ -157,6 +159,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Flower Tweaks](https://modrinth.com/mod/flower-tweaks)
 * [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port)
 * [Friends&Foes](https://modrinth.com/mod/friends-and-foes)
+* [FroglightsReimagined](https://modrinth.com/mod/froglightsreimagined)
 * [FrozenLib](https://modrinth.com/mod/frozenlib)
 * [FTB Essentials](https://www.curseforge.com/minecraft/mc-mods/ftb-essentials)
 * [FTB Filter System](https://www.curseforge.com/minecraft/mc-mods/ftb-filter-system)
@@ -202,7 +205,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)
 * [Lavender](https://modrinth.com/mod/lavender)
 * [LazyDFU](https://modrinth.com/mod/lazydfu)
-* [Legendary Tooltips](https://modrinth.com/mod/legendary-tooltips)
 * [Let Me Despawn](https://modrinth.com/mod/lmd)
 * [Library Ferret](https://modrinth.com/mod/library-ferret)
 * [Lithium](https://modrinth.com/mod/lithium)
@@ -212,6 +214,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Log Cleaner](https://modrinth.com/mod/log-cleaner)
 * [Lootr](https://modrinth.com/mod/lootr)
 * [Lootr Compatibility BetterEnd](https://www.curseforge.com/minecraft/data-packs/lootr-compat-betterend)
+* [Macaw's Holidays](https://modrinth.com/mod/macaws-holidays)
 * [Macaw's Paintings](https://modrinth.com/mod/macaws-paintings)
 * [Macaw's Paths and Pavings](https://modrinth.com/mod/macaws-paths-and-pavings)
 * [MaLiLib](https://modrinth.com/mod/malilib)
@@ -265,7 +268,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Packet Fixer](https://modrinth.com/mod/packet-fixer)
 * [Patchouli](https://modrinth.com/mod/patchouli)
 * [Peaceful Hunger](https://modrinth.com/mod/peaceful-hunger)
-* [Peaceful Mob Drops Complete](https://www.curseforge.com/minecraft/mc-mods/peaceful-mob-drops-complete)
 * [Peaceful Moon](https://www.curseforge.com/minecraft/mc-mods/peaceful-moon-fabric)
 * [Perfect Plushies](https://modrinth.com/mod/perfect-plushies)
 * [Platform (Dependency)](https://modrinth.com/mod/platform)
@@ -275,6 +277,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Preferred Gamerules](https://modrinth.com/mod/preferred-gamerules)
 * [Presence Footsteps](https://modrinth.com/mod/presence-footsteps)
 * [Prism](https://modrinth.com/mod/prism-lib)
+* [Pumpkins Accelerated](https://modrinth.com/mod/more-pumpkins!)
 * [Puzzle](https://modrinth.com/mod/puzzle)
 * [PuzzlesLib](https://modrinth.com/mod/puzzles-lib)
 * [Qrafty’s End Villages (Datapack)](https://modrinth.com/datapack/qraftys-end-villages)
@@ -301,6 +304,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Searchables](https://modrinth.com/mod/searchables)
 * [Secure Crops](https://modrinth.com/mod/secure-crops)
 * [Show Me What You Got](https://modrinth.com/mod/show-me-what-you-got)
+* [Show Me Your Skin](https://modrinth.com/mod/show-me-your-skin)
 * [Shulker Drops Two](https://modrinth.com/mod/shulker-drops-two)
 * [Sign Copy](https://modrinth.com/mod/sign-copy)
 * [Simple Copper Pipes](https://modrinth.com/mod/simple-copper-pipes)
@@ -346,6 +350,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Tom's Simple Storage Mod](https://modrinth.com/mod/toms-storage)
 * [Too Cheap!](https://modrinth.com/mod/too-cheap)
 * [Tool Stats](https://modrinth.com/mod/tool-stats)
+* [Tooltip Overhaul](https://modrinth.com/mod/tooltip-overhaul)
 * [Towns and Towers](https://modrinth.com/mod/towns-and-towers)
 * [Trade Cycling](https://modrinth.com/mod/trade-cycling)
 * [Trash Cans](https://modrinth.com/mod/trash-cans)
@@ -366,9 +371,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Wearable Lanterns](https://modrinth.com/mod/wearable-lanterns)
 * [Welcome Screen](https://modrinth.com/mod/welcome-screen)
 * [What Are They Up To](https://modrinth.com/mod/what-are-they-up-to)
-* [Why stacks of 16?](https://modrinth.com/mod/why-stacks-of-16)
 * [Wireless Redstone](https://modrinth.com/mod/wirelessredstone)
-* [Wool Tweaks](https://modrinth.com/mod/wool-tweaks)
 * [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap)
 * [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map)
 * [YetAnotherConfigLib (YACL)](https://modrinth.com/mod/yacl)

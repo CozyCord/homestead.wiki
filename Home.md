@@ -36,7 +36,6 @@ _Built on Fabric 0.16.14 | Minecraft 1.20.1 | Java 17_
 * [World Generation Features](https://github.com/iamtokimi/homestead/wiki/World-Generation-Features)
 * [Progression System Overview](https://github.com/iamtokimi/homestead/wiki/Progression-System-Overview)
 * [Peaceful Progression](https://github.com/iamtokimi/homestead/wiki/Peaceful-Progression)
-* [Custom Homestead Mod](https://github.com/iamtokimi/homestead/wiki/Custom-Homestead-Mod)
 * [Full Mods List](https://github.com/iamtokimi/homestead/wiki/Full-Mods-List)
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)

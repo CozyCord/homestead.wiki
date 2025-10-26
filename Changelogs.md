@@ -1,3 +1,22 @@
+# 🧰 Homestead 1.2.2 Hotfix Update
+
+## ⚙️ Summary
+A small but important hotfix update addressing recent server-side stability issues related to CozyStudios Core items and tools.
+
+---
+
+## 🧩 Fixes & Adjustments
+- **Updated CozyStudios Core** to the latest version — improves backend optimization and fixes server desyncs with certain items.  
+- **Updated ExcavatorsAndHammers** to ensure full compatibility and fixing recipes etc.  
+- **_Hopefully_ Fixed server-side issues** where certain CozyStudios Core items or entities caused errors or crashes when used in multiplayer.  
+
+---
+
+## 📦 Notes
+This update is primarily backend-focused — players shouldn’t see major gameplay changes, but **servers will now run much more smoothly** with CozyStudios Core content.
+
+---
+
 # 🛠️ Homestead 1.2.1 Hotfix Update
 
 ## ⚙️ Summary

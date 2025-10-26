@@ -8,13 +8,13 @@
 Peaceful spirits that help your farms flourish.  
 **Spawns:** Forests, Deserts, Badlands, Taigas, Icy Biomes, Snowy Biomes, Swamps  
 **Variants:** Normal, Cactus, Frosted, Swampy  
-**Taming/Breeding Item:** Cozy Crumbs
-**Breedable:** Yes
+**Taming & Breeding Item:** Cozy Crumbs  
 
 **Behavior**
-- Can be tamed and sat.
-- Random chance every few minutes to bonemeal the ground around you.
-- Bonemeal radius, cooldown, and chance are configurable.
+- Can be tamed and sat.  
+- Random chance every few minutes to bonemeal the ground around you.  
+- Bonemeal radius, cooldown, and chance are configurable.  
+- Can be **bred** using Cozy Crumbs.  
 
 ---
 
@@ -22,12 +22,12 @@ Peaceful spirits that help your farms flourish.
 Tiny mushroom pals that light your way at night.  
 **Spawns:** Forest, Dark Forest, Meadow, Mushroom Island, Snowy/Icy Biomes, Crimson Forest, Warped Forest, Lush Caves  
 **Variants:** Normal, Icy, Crimson, Warped, Lush  
-**Taming/Breeding Item:** Cozy Crumbs
-**Breedable:** Yes
+**Taming & Breeding Item:** Cozy Crumbs  
 
 **Behavior**
-- Can be tamed and sat.
-- Emits light at night and acts like a torch while following you.
+- Can be tamed and sat.  
+- Emits light at night and acts like a torch while following you.  
+- Can be **bred** using Cozy Crumbs.  
 
 ---
 
@@ -35,12 +35,12 @@ Tiny mushroom pals that light your way at night.
 Majestic mounts from the deep woods.  
 **Spawns:** Dark Forest  
 **Variants:** None  
-**Taming/Breeding Item:** Mystical Berries (from the Mystical Trader)
-**Breedable:** Yes
+**Taming & Breeding Item:** Mystical Berries (from the Mystical Trader)  
 
 **Behavior**
-- Rideable like a horse.
-- Randomized speed and jump stats.
+- Rideable like a horse.  
+- Randomized speed and jump stats — hunt for a perfect roll.  
+- Can be **bred** using Mystical Berries.  
 
 ---
 

@@ -11,6 +11,7 @@
 - **CozyStudios Core**
 - **Tooltip Overhaul**
 - **Gravestones**
+- **Block Swap**
 
 ---
 

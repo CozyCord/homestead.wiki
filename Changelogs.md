@@ -1,3 +1,21 @@
+# 🛠️ Homestead 1.2.1 Hotfix Update
+
+## ⚙️ Summary
+This quick hotfix addresses several critical issues from version **1.2.0**, ensuring smoother gameplay and server compatibility for all players.
+
+---
+
+## 🧩 Fixes & Adjustments
+- **Fixed the Block Swap error** that was causing client and server crashes.  
+- **Updated the server pack** to resolve version mismatch issues during connections.  
+- **Removed the Block Swap mod** as it was no longer needed after the transition to CozyStudios Core.  
+- **Removed the Tranquil Lantern replacement script** (now handled natively by CozyStudios Core).  
+
+---
+
+✨ **Thank you for your patience and continued support during this transition!**  
+Join the discussion and report any lingering issues on our [CozyCord Discord](https://discord.gg/cozycord).
+
 # 🎃 Homestead 1.2.0 Update Changelog
 (⚠️NOTE: WITH THE REMOVAL OF THE HOMESTEAD MOD, YOU WILL LOSE ANY FERNLINGS,MUSHLINGS,OR MYSTICAL ELKS AND ANY GOLDEN LEAVES, COZY CRUMBS, OR TRANQUIL LANTERNS FROM THE MOD! IT WAS REPLACED WITH OUR BRAND NEW COZYSTUDIOS CORE MOD WHICH RECODED EVERYTHING TO BE WAY MORE OPTIMIZED AND ADD MORE FEATURES!)
 

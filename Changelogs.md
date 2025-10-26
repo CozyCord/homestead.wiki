@@ -9,6 +9,7 @@
 - **Show Me Your Skin!**
 - **CozyStudios Core**
 - **Tooltip Overhaul**
+- **Gravestones**
 
 ---
 
@@ -17,6 +18,7 @@
 - **Why Stacks of 16?**
 - **Wool Tweaks**
 - **Legendary Tooltips**
+- **Keep Some Inventory**
 
 ---
 
@@ -38,6 +40,7 @@
 - **AzureLib Updated > 3.0.27**
 - **Balm Updated > 7.3.37**
 - **Collective Updated > 8.12**
+- **Create > 6.0**
 - **Entity Culling Updated > 1.9.2**
 - **Euphoria Patches Updated > 1.7.3-r5.6.1**
 - **Fzzy Config Updated > 0.7.3**

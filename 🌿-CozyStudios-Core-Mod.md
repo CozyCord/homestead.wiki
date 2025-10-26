@@ -81,6 +81,13 @@ A builder-focused smelter.
 
 ---
 
+### 🌿 Arborist Table
+The job block for the Arborist villager.  
+- **Function:** Used by villagers to take on the Arborist profession.  
+- **Recipe:** A Barrel surrounded by any type of Sapling.  
+
+---
+
 ## 🍃 Items
 
 ### 🍁 Golden Leaf

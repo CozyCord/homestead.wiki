@@ -15,7 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(377 Total)
+(376 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Lunar Events
@@ -61,7 +61,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [BisectHosting Server Integration Menu](https://modrinth.com/mod/bisect-mod)
 * [Blahaj](https://modrinth.com/mod/blahaj_fabric)
 * [Block Runner](https://modrinth.com/mod/block-runner)
-* [Block Swap](https://modrinth.com/mod/block-swap)
 * [Bookshelf](https://modrinth.com/mod/bookshelf-lib)
 * [Bridging Mod](https://modrinth.com/mod/bridging-mod)
 * [CarryOn](https://modrinth.com/mod/carry-on)

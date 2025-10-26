@@ -8,7 +8,8 @@
 Peaceful spirits that help your farms flourish.  
 **Spawns:** Forests, Deserts, Badlands, Taigas, Icy Biomes, Snowy Biomes, Swamps  
 **Variants:** Normal, Cactus, Frosted, Swampy  
-**Taming:** Cozy Crumbs
+**Taming/Breeding Item:** Cozy Crumbs
+**Breedable:** Yes
 
 **Behavior**
 - Can be tamed and sat.
@@ -21,7 +22,8 @@ Peaceful spirits that help your farms flourish.
 Tiny mushroom pals that light your way at night.  
 **Spawns:** Forest, Dark Forest, Meadow, Mushroom Island, Snowy/Icy Biomes, Crimson Forest, Warped Forest, Lush Caves  
 **Variants:** Normal, Icy, Crimson, Warped, Lush  
-**Taming:** Cozy Crumbs
+**Taming/Breeding Item:** Cozy Crumbs
+**Breedable:** Yes
 
 **Behavior**
 - Can be tamed and sat.
@@ -33,7 +35,8 @@ Tiny mushroom pals that light your way at night.
 Majestic mounts from the deep woods.  
 **Spawns:** Dark Forest  
 **Variants:** None  
-**Taming:** Mystical Berries (from the Mystical Trader)
+**Taming/Breeding Item:** Mystical Berries (from the Mystical Trader)
+**Breedable:** Yes
 
 **Behavior**
 - Rideable like a horse.

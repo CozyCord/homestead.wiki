@@ -21,7 +21,7 @@
 - **Wool Tweaks**
 - **Legendary Tooltips**
 - **Keep Some Inventory**
-- **Homestead**
+- **Homestead (Replaced with CozyStudios Core)**
 
 ---
 

@@ -8,8 +8,8 @@ This quick hotfix addresses several critical issues from version **1.2.0**, ensu
 ## 🧩 Fixes & Adjustments
 - **Fixed the Block Swap error** that was causing client and server crashes.  
 - **Updated the server pack** to resolve version mismatch issues during connections.  
-- **Removed the Block Swap mod** as it was no longer needed after the transition to CozyStudios Core.  
-- **Removed the Tranquil Lantern replacement script** (now handled natively by CozyStudios Core).  
+- **Removed the Block Swap mod** as it was breaking things.  
+- **Removed the Tranquil Lantern replacement script**.  
 
 ---
 

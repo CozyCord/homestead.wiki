@@ -36,6 +36,7 @@
 - **Balanced various quest rewards**
 - **Fixed the no health regeneration bug**
 - **Fixed tooltips showing a shield icon on non-shield items**
+- **Wrote a scripts that replaces old tranquil lanterns with new ones**
 
 ---
 

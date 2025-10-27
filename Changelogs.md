@@ -1,3 +1,48 @@
+# 🌾 Homestead 1.2.3 Update
+
+## ⚙️ Summary
+This update focuses on fixing major bugs, improving server stability, and cleaning up outdated mods. It also introduces **Universal Graves** to replace the old Gravestones system.
+
+---
+
+## 🌱 Added Mods & Datapacks
+- **Universal Graves**
+
+---
+
+## ❌ Removed Mods & Datapacks
+- **Gravestones**
+- **Gravestones Fix**
+
+---
+
+## 🧸 Fixes & Additions
+- **Fixed** the duplicated items glitch caused by Gravestones.  
+- **Fixed** the *keepInventory* bug from Gravestones.  
+- **Fixed** the *Double Doors* crash that occurred when villagers attempted to open paired doors.  
+- **Fixed** the *slow Nether bug* (caused by a ticking event in CozyStudios Core).  
+- **Fixed** the missing item in the *Catch of the Day* questline.  
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- **ExcavatorsAndHammers Updated > 0.3**  
+- **Sophisticated Backpacks Updated > 3.23.4.5.110**  
+- **Double Doors Updated > 7.2**  
+- **Collective Updated > 8.13**  
+- **Sparse Structures Updated > 3.0**  
+- **Connectible Chains Updated > 2.5.5**  
+- **Elytra Trims Updated > 3.9.0**  
+- **CozyStudios Core Updated > 0.3**
+
+---
+
+## 📦 Notes
+Gravestones has been fully replaced with **Universal Graves** for improved compatibility and performance.  
+All server-side issues related to *Double Doors* and *CozyStudios Core ticking events* should now be resolved.
+
+---
+
 # 🧰 Homestead 1.2.2 Hotfix Update
 
 ## ⚙️ Summary

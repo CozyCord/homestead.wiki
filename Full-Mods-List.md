@@ -361,7 +361,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [TxniLib](https://modrinth.com/mod/txnilib)
 * [Umbrellas](https://modrinth.com/mod/pneumono_umbrellas)
 * [Universal Bone Meal](https://modrinth.com/mod/universal-bone-meal)
-* [Universal Graves] (https://modrinth.com/mod/universal-graves)
+* [Universal Graves](https://modrinth.com/mod/universal-graves)
 * [Vanilla Backport](https://modrinth.com/mod/vanillabackport)
 * [Vein Mining Enchantment](https://modrinth.com/mod/vein-mining)
 * [Via Romana](https://modrinth.com/mod/via-romana)

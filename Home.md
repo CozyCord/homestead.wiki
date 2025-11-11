@@ -33,7 +33,7 @@ _Built on Fabric 0.16.14 | Minecraft 1.20.1 | Java 17_
 ### 🛤️ Core Features
 
 * [Quest System Overview](https://github.com/iamtokimi/homestead/wiki/Quest-System-Overview)
-* [Custom CozyStudios Core Mod](https://github.com/CozyCord/homestead/wiki/🌿-CozyStudios-Core-Mod)
+* [Custom CozyStudios Core Mod](https://github.com/CozyCord/cozy-studios-core-mod-1.20.1/wiki/🌿-CozyStudios-Core-Mod)
 * [World Generation Features](https://github.com/iamtokimi/homestead/wiki/World-Generation-Features)
 * [Progression System Overview](https://github.com/iamtokimi/homestead/wiki/Progression-System-Overview)
 * [Peaceful Progression](https://github.com/iamtokimi/homestead/wiki/Peaceful-Progression)

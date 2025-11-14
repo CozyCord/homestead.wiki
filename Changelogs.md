@@ -1,3 +1,62 @@
+# 🌾 Homestead 1.2.4 Update
+
+## ⚙️ Summary
+This update restores the normal Homestead experience after the Halloween event, fixes long-standing visual and gameplay bugs, improves menu behavior, and updates several mods for stability and performance.
+
+---
+
+## 🌱 Added Mods & Datapacks
+- **Respect My Trims**
+
+---
+
+## ❌ Removed Mods & Datapacks
+- **Model Gap Fix**
+
+---
+
+## 🧸 Fixes & Additions
+- **Reverted** the Halloween look back to the standard Day/Night cycle on the main menu.  
+- **Fixed** overlapping sign button text between hanging signs and regular signs. (Thanks to Reddione!)  
+- **Added** floatie rubber rings to the item obliterator blacklist due to a severe teleportation bug.  
+- **Fixed** several broken quests across various questlines.  
+- **Fixed** the Carry On × Connectible Chains interaction bug. (Thanks to naamloos!)
+- **Finally fixed** the white-line torch rendering bug. (Huge thanks to Nobu!)  
+- **Turned off** Hot Armor Swapping in Mouse Wheelie, restoring the ability to open backpacks in hand.  
+- **Added** Tom’s Simple Storage GUI textures to match the Homestead Essentials look.  
+- **Updated** shaders to the latest version to resolve the Euphoria Patches error.  
+- **Fixed** the main menu discord, patreon, and wiki buttons so they properly open links again.
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- **BH Menu > 2.4.2**  
+- **Chat Heads > 0.14.2**  
+- **Cool Rain > 1.3.0**  
+- **CozyStudios Core > 0.6**  
+- **Elytra Trims > 3.9.3**  
+- **Entity Culling > 1.9.3**  
+- **Euphoria Patches > 1.7.7r5.6.1**  
+- **ExcavatorsAndHammers > 0.4**  
+- **Farmer’s Delight > 2.4.1**  
+- **FroglightsReimagined > 0.2**  
+- **JEBr > 2.3.0**  
+- **JEI > 15.20.0.118**  
+- **MCPitanLib > 3.4.3**  
+- **ModernFix > 5.25.1**  
+- **Moonlight Lib > 2.16.16**  
+- **Not Enough Animations > 1.10.6**  
+- **Tectonic > 3.0.17**  
+- **Via Romana > 2.1.1**
+
+---
+
+## 📦 Notes
+This update focuses on stability, visual polish, and restoring standard Homestead menus and behavior after the Halloween event.
+If you encounter new issues, please report them in **#bug-reports** on CozyCord!
+
+---
+
 # 🌾 Homestead 1.2.3 Update
 
 ## ⚙️ Summary

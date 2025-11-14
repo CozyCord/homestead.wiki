@@ -1,3 +1,20 @@
+# 🪧 Homestead 1.2.5 Hotfix Update
+
+## ⚙️ Summary
+Fixing an issue with Via Romana
+
+---
+
+## 🌱 Added Mods
+- **Better Ping Display**
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- **Via Romana < 2.0.1**
+
+---
+
 # 🌾 Homestead 1.2.4 Update
 
 ## ⚙️ Summary

@@ -15,7 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(376 Total)
+(377 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Lunar Events
@@ -57,6 +57,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [BCLib](https://modrinth.com/mod/bclib)
 * [Beautify:Refabricated](https://modrinth.com/mod/beautify-refabricated)
 * [Better Climbing](https://modrinth.com/mod/better-climbing)
+* [Better Ping Display](https://modrinth.com/mod/better-ping-display-fabric)
 * [Better Trees (Datapack)](https://modrinth.com/mod/better-trees)
 * [BisectHosting Server Integration Menu](https://modrinth.com/mod/bisect-mod)
 * [Blahaj](https://modrinth.com/mod/blahaj_fabric)
@@ -228,7 +229,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [MmmMmmMmmMmm](https://modrinth.com/mod/mmmmmmmmmmmm)
 * [Mob Explosion Greifing Gamerule](https://modrinth.com/mod/mobexplosiongriefinggamerule)
 * [Mod Menu](https://modrinth.com/mod/modmenu)
-* [Model Gap Fix](https://modrinth.com/mod/modelfix)
 * [Modern World Creation](https://modrinth.com/mod/modern-world-creation)
 * [ModernFix](https://modrinth.com/mod/modernfix)
 * [Moonlight Lib](https://modrinth.com/mod/moonlight)
@@ -295,6 +295,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Repurposed Structures - VillagerPlus Compat](https://modrinth.com/mod/repurposed-structures-villagerplus-compat)
 * [Resourceful Config](https://modrinth.com/mod/resourceful-config)
 * [Resourceful Lib](https://modrinth.com/mod/resourceful-lib)
+* [Respect My Trims](https://modrinth.com/mod/respect-my-trims)
 * [Rhino](https://modrinth.com/mod/rhino)
 * [Ribbits](https://modrinth.com/mod/ribbits)
 * [RightClickHarvest](https://modrinth.com/mod/rightclickharvest)

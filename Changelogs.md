@@ -1,3 +1,17 @@
+# 🌕 Homestead 1.2.6.1 Hotfix Update
+
+## ⚙️ Summary
+Fixing a major issue with TPS due to Enhanced Celestials.
+
+---
+
+## ❌ Removed Mods & Datapacks
+- **Enhanced Celestials**
+- **Peaceful Moon**
+- **Miners Moon**
+
+---
+
 # ☕︎ Homestead 1.2.6 Update
 
 ## ⚙️ Summary

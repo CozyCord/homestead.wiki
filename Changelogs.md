@@ -1,3 +1,24 @@
+# ☕︎ Homestead 1.2.6 Update
+
+## ⚙️ Summary
+Fixing a major issue with mobs spawning weirdly or not at all.
+
+---
+🧸 Fixes & Additions
+- **Added a special plushie for someone who’s been waiting a long time for it. ❤️**
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- **CozyStudios Core > 0.8**
+- **Via Romana > 2.1.2**
+- **JEI > 15.20.0.121**
+- **Vanilla Backport > 1.1.5.1**
+- **Platform > 1.2.11.3**
+- **ExcavatorsAndHammers > 0.5**
+
+---
+
 # 🪧 Homestead 1.2.5 Hotfix Update
 
 ## ⚙️ Summary

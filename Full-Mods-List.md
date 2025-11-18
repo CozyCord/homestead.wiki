@@ -15,10 +15,9 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(377 Total)
+(373 Total)
 
 **Custom Mods/Datapacks**
-* ★ Homestead Lunar Events
 * ★ Homestead Mod Configurations
 * ★ Homestead Addons
 * ★ TameableMinisheep
@@ -133,7 +132,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Enchantment Descriptions](https://modrinth.com/mod/enchantment-descriptions)
 * [End's Delight](https://modrinth.com/mod/ends-delight)
 * [Enhanced Block Entities](https://modrinth.com/mod/ebe)
-* [Enhanced Celestials](https://modrinth.com/mod/enhanced-celestials)
 * [Entity Culling](https://modrinth.com/mod/entityculling)
 * [Euphoria Patches](https://modrinth.com/mod/euphoria-patches)
 * [ExcavatorsAndHammers](https://modrinth.com/mod/excavatorsandhammers)
@@ -223,7 +221,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Melody](https://modrinth.com/mod/melody)
 * [Memory Leak Fix](https://modrinth.com/mod/memoryleakfix)
 * [MidnightLib](https://modrinth.com/mod/midnightlib)
-* [Miner's Moon](https://www.curseforge.com/minecraft/mc-mods/miners-moon-fabric)
 * [Mixin Conflict Helper](https://modrinth.com/mod/mixin-conflict-helper)
 * [MixinTrace](https://modrinth.com/mod/mixintrace)
 * [MmmMmmMmmMmm](https://modrinth.com/mod/mmmmmmmmmmmm)
@@ -267,7 +264,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Packet Fixer](https://modrinth.com/mod/packet-fixer)
 * [Patchouli](https://modrinth.com/mod/patchouli)
 * [Peaceful Hunger](https://modrinth.com/mod/peaceful-hunger)
-* [Peaceful Moon](https://www.curseforge.com/minecraft/mc-mods/peaceful-moon-fabric)
 * [Perfect Plushies](https://modrinth.com/mod/perfect-plushies)
 * [Platform (Dependency)](https://modrinth.com/mod/platform)
 * [PneumonoCore](https://modrinth.com/mod/pneumono_core)

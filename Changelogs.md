@@ -1,3 +1,37 @@
+# 🌾 Homestead 1.2.7 Update
+
+## ⚙️ Summary
+A small update adding a few new mods (one made by CozyStudios) and keeping everything polished with important mod updates.
+
+---
+
+## 🌱 Added Mods & Datapacks
+- **Squish**
+- **Create Enchantment Industry**
+
+---
+
+## 🔧 Updated Mods
+- **Amendments > 2.2.3**
+- **Drippy Loading Screen > 3.1.0**
+- **Enchanter Fix > 1.7**
+- **Euphoria Patches > 1.7.8-r.5.6.1**
+- **Fancy Menu > 3.8.0**
+- **JEI > 15.20.0.125**
+- **MidnightLib > 1.9.1**
+- **Mouse Wheelie > 1.14.0-beta.3**
+- **Packet Fixer > 3.3.1**
+- **Puzzle > 2.2.0**
+- **Supplementaries Squared > 1.1.27**
+
+---
+
+## 📦 Notes
+This update is mostly maintenance-focused, adding a couple of fun mods while keeping the pack stable and up to date.  
+If you run into any new bugs, drop them in **#bug-reports** on [CozyCord](https://discord.gg/cozycord)!
+
+---
+
 # 🌕 Homestead 1.2.6.1 Hotfix Update
 
 ## ⚙️ Summary

@@ -15,7 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(373 Total)
+(375 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Mod Configurations
@@ -90,9 +90,10 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [CraftTweaker](https://modrinth.com/mod/crafttweaker)
 * [Crate Delight](https://modrinth.com/mod/crate-delight)
 * [CraterLib (Dependency)](https://modrinth.com/mod/craterlib)
+* [Create](https://modrinth.com/mod/create-fabric)
 * [Create Contraption Controls](https://modrinth.com/mod/create-contraption-terminals)
 * [Create Deco](https://modrinth.com/mod/create-deco)
-* [Create](https://modrinth.com/mod/create-fabric)
+* [Create: Enchantment Industry](https://modrinth.com/mod/create-enchantment-industry-fabric-legacy)
 * [Create: Oxidized](https://modrinth.com/mod/create_oxidized)
 * [Create: Slice & Dice](https://modrinth.com/mod/slice-and-dice)
 * [Create: Steam 'n' Rails](https://modrinth.com/mod/create-steam-n-rails)
@@ -323,6 +324,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Spawn](https://modrinth.com/mod/spawn-mod)
 * [Spelunkery](https://modrinth.com/mod/spelunkery)
 * [Spud’s Shops](https://modrinth.com/mod/spuds-shops)
+* [Squish](https://modrinth.com/mod/squish)
 * [Stack Refill](https://modrinth.com/mod/stack-refill)
 * [StackDeobfuscator](https://modrinth.com/mod/stackdeobf)
 * [Starter Kit](https://modrinth.com/mod/starter-kit)

@@ -1,3 +1,22 @@
+# 🌿 Homestead 1.2.8 Update
+
+---
+
+## 🧸 Fixes & Additions
+- **Fixed** some OP quest rewards to make progression make more sense and add more adventure into the game.
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- **CozyStudios Core > 0.9**  
+- **Squish > 0.2**  
+- **Via Romana > 2.1.3**  
+- **Data Anchor > 1.0.0.20**  
+- **FancyMenu > 3.8.1**  
+- **Mouse Wheelie < 1.13.0** (Fixes the random crashes)
+
+---
+
 # 🌾 Homestead 1.2.7 Update
 
 ## ⚙️ Summary

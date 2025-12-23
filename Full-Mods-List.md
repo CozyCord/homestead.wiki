@@ -15,7 +15,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 
 ## 📃 The Mods
 ⬇️⬇️⬇️⬇️⬇️⬇️⬇️
-(375 Total)
+(372 Total)
 
 **Custom Mods/Datapacks**
 * ★ Homestead Mod Configurations
@@ -56,7 +56,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [BCLib](https://modrinth.com/mod/bclib)
 * [Beautify:Refabricated](https://modrinth.com/mod/beautify-refabricated)
 * [Better Climbing](https://modrinth.com/mod/better-climbing)
-* [Better Ping Display](https://modrinth.com/mod/better-ping-display-fabric)
 * [Better Trees (Datapack)](https://modrinth.com/mod/better-trees)
 * [BisectHosting Server Integration Menu](https://modrinth.com/mod/bisect-mod)
 * [Blahaj](https://modrinth.com/mod/blahaj_fabric)
@@ -159,6 +158,7 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [Flower Tweaks](https://modrinth.com/mod/flower-tweaks)
 * [Forge Config API Port](https://modrinth.com/mod/forge-config-api-port)
 * [Friends&Foes](https://modrinth.com/mod/friends-and-foes)
+* [Friends For Life](https://modrinth.com/mod/friends-for-life)
 * [FroglightsReimagined](https://modrinth.com/mod/froglightsreimagined)
 * [FrozenLib](https://modrinth.com/mod/frozenlib)
 * [FTB Essentials](https://www.curseforge.com/minecraft/mc-mods/ftb-essentials)
@@ -233,9 +233,6 @@ Mods marked with ★ are either custom or have special integration built specifi
 * [More Axolotl Variants API](https://modrinth.com/mod/mavapi)
 * [More Axolotl Variants Mod](https://modrinth.com/mod/mavm)
 * [More Chat History](https://modrinth.com/mod/morechathistory)
-* [More Compat Variants (Nature's Spirit)](https://modrinth.com/mod/more-compatibility-variants-ns)
-* [More Compat Variants (Oh The Biomes We've Gone)](https://modrinth.com/mod/more-compatibility-variants-otbwg)
-* [More Compat Variants (Let's Do)](https://modrinth.com/mod/more-compatibility-variants-lets-do)
 * [More Culling](https://modrinth.com/mod/moreculling)
 * [More Enchantment Info](https://modrinth.com/mod/more-enchantment-info)
 * [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks)

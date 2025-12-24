@@ -1,3 +1,83 @@
+# 🎄 Homestead 1.2.9 Update
+
+## ⚙️ Summary
+This update ushers in the holiday season with a festive new main menu, resolves several broken recipes and quest issues, improves visual defaults, and delivers a large round of mod updates for stability and compatibility.
+
+---
+
+## 🌱 Added Mods
+- **Friends For Life**
+
+---
+
+## ❌ Removed Mods
+- **Better Ping Display**
+- **Companion** (Replaced by Friends For Life)
+- **More Compatibility Variants (Nature’s Spirit)**
+- **More Compatibility Variants (Oh The Biomes We’ve Gone)**
+- **More Compatibility Variants (Let’s Do)**
+
+---
+
+## 🧸 Fixes & Additions
+- **Added** a brand new Christmas-themed background and logo for the holidays.
+- **Fixed** the Ghast Harness quest item being broken.
+- **Fixed** the milling wheat recipe being broken.
+- **Fixed** End Rod and Heart particles being turned off by default.
+- **Fixed** the Cinematic Camera being turned on by default.
+- **Fixed** non-needed Resource Packs being able to be removed.
+- **Fixed** Supplementaries presents not being able to be dyed. (Thanks to Salad!)
+- **Fixed** recipes for Daub slabs and stairs. (Thanks to Salad!)
+- **Added** a recipe for Ribbits Toadstools.
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- **3D Skin Layers > 1.10.1**
+- **AmbientSounds > 6.3.1**
+- **Chef’s Delight – Farmer’s Delight Villagers > 1.0.4**
+- **Clutter > 0.6.2**
+- **Cool Rain > 1.3.1**
+- **CozyStudios Core > 1.0**
+- **CraterLib > 3.0.1**
+- **EMI Loot > 0.7.8**
+- **Enchantment Descriptions > 17.1.20**
+- **Entity Culling > 1.9.4**
+- **Fabric Language Kotlin > 1.13.8**
+- **Fairy Lights > 1.1.0**
+- **Forge Config API Port > 8.0.3**
+- **FroglightsReimagined > 0.3**
+- **FzzyConfig > 0.7.4**
+- **Geophilic > 3.4.5**
+- **Gliders > 1.2.0**
+- **Hexalia > 1.2.82**
+- **ImmediatelyFast > 1.5.3**
+- **JEBr > 2.4.0**
+- **JEI > 15.20.0.128**
+- **Lithium > 0.11.4**
+- **Lootr > 0.7.35.86**
+- **Macaw’s Holidays > 1.1.2**
+- **MidnightLib > 1.9.2**
+- **ModernFix > 5.25.2**
+- **Mouse Wheelie > 1.14.2**
+- **Oh The Biomes We’ve Gone > 1.7.3**
+- **Ribbits > 3.0.5**
+- **Simple Discord RPC > 4.0.5**
+- **Sophisticated Core > 1.2.7.15.166**
+- **Squish > 0.3**
+- **Subtle Effects > 1.13.2**
+- **Supplementaries Squared > 1.1.28**
+- **Tooltip Overhaul > 1.4.0**
+- **Via Romana > 2.2.1**
+
+---
+
+## 📦 Notes
+This update focuses on holiday presentation, fixing broken progression elements, and ensuring a smoother Homestead experience during the festive season.
+If you encounter any issues, please report them in **#bug-reports** on CozyCord!
+
+---
+
 # 🌿 Homestead 1.2.8 Update
 
 ---

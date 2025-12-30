@@ -1,3 +1,33 @@
+# ☕︎ Homestead 1.2.9.1 Update
+
+## ⚙️ Summary
+This is a small follow-up patch to the 1.2.9 holiday update, reverting seasonal visuals back to the standard Homestead look and applying several important mod updates for stability, performance, and compatibility.
+
+---
+
+## 🧸 Fixes & Additions
+- Reverted the Christmas-themed backgrounds and logos back to the standard Homestead visuals.
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- Connectible Chains > 2.5.6
+- CozyStudios Core > 1.1
+- Entity Culling > 1.9.5
+- Extreme Sound Muffler > 3.49.2
+- Fairy Lights > 1.1.1
+- JEBr > 2.5.0
+- JEI > 15.20.0.129
+- Oh The Biomes We’ve Gone > 1.7.4
+- Particle Rain > v4-beta.5
+- Simple Voice Chat > 2.6.10
+
+---
+
+If you encounter any issues, please report them in #bug-reports on CozyCord.
+
+---
+
 # 🎄 Homestead 1.2.9 Update
 
 ## ⚙️ Summary

@@ -22,9 +22,11 @@ The server pack includes:
 ## 📥 Download the Latest Server Pack
 Click below to download the latest server files:
 
-🔗 [Download Homestead Server Pack 1.2.9.1](https://drive.google.com/file/d/1OM707P8-Ta2QMqGKPjDRZUhVSok0mLV7/view?usp=sharing)
+🔗 [Download Homestead Server Pack 1.2.9.2](https://drive.google.com/file/d/1KrsOqyAzhqMI3cn5eZxtJGdksWY6nDPr/view?usp=sharing)
 
 ## 📥 Past Server Packs
+
+🔗 [Download Homestead Server Pack 1.2.9.1](https://drive.google.com/file/d/1OM707P8-Ta2QMqGKPjDRZUhVSok0mLV7/view?usp=sharing)
 
 🔗 [Download Homestead Server Pack 1.2.9](https://drive.google.com/file/d/1ue_XPY7efOti9vMNneBIrj_itY3TbUCD/view?usp=sharing)
 

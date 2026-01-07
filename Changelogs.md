@@ -1,3 +1,29 @@
+# ☕︎ Homestead 1.2.9.2 Update
+
+## ⚙️ Summary
+This update focuses on targeted mod adjustments and quest fixes, resolving progression issues and improving overall stability and usability within Homestead.
+
+---
+
+## 🧸 Fixes & Additions
+- Fixed the Lectern GUI
+- Fixed the “Visit a Skyris Vale Biome” quest
+- Updated Hexalia Quests (Herbal Hexes) to better align with the mod’s features
+
+---
+
+## 🔧 Updated / Downgraded Mods
+- Connectible Chains > 2.5.5
+- Via Romana > 2.2.2
+- Xaero’s Minimap > 25.3.5
+- Xaero’s World Map > 1.40.6
+
+---
+
+If you encounter any issues, please report them in #bug-reports on CozyCord.
+
+---
+
 # ☕︎ Homestead 1.2.9.1 Update
 
 ## ⚙️ Summary

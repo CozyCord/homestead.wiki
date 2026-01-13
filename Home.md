@@ -5,7 +5,7 @@
 🌿 Homestead is a cozy Vanilla+ Minecraft modpack built for explorers, builders, and survivors.
 Whether you prefer peaceful building or daring adventures, Homestead provides a handcrafted experience with custom quests, structures, mobs, and items — all designed to keep you playing far beyond the usual two-week phase.
 
-_Built on Fabric 0.72.2 | Minecraft 1.20.1 | Java 17_
+_Built on Fabric 0.17.2 | Minecraft 1.20.1 | Java 17_
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 

@@ -47,7 +47,7 @@ This way, your progress and quests are always safe!
 * Squishy Friends – Plushie Mod Quests
 * Catch of the Day - Fishing Quests
 * TIPS – Helpful Tips and Tricks
-* Homestead Mod Tips – Special Tips & Info for Custom Homestead Features
+* CozyStudios Core Mod Tips – Special Tips & Info for Custom Homestead Features
 
 ![](https://cdn.modrinth.com/data/cached_images/5b22205d972d2006c6bd3ff913524a33f8a5761e.png)
 

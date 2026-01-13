@@ -45,6 +45,7 @@ This way, your progress and quests are always safe!
 * Signals in the Stillness – Wireless Redstone Quests
 * Shaped With Care – Chipped Mod Quests
 * Squishy Friends – Plushie Mod Quests
+* Catch of the Day - Fishing Quests
 * TIPS – Helpful Tips and Tricks
 * Homestead Mod Tips – Special Tips & Info for Custom Homestead Features
 
